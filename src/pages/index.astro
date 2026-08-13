@@ -8,39 +8,82 @@ import '../styles/landing.css';
 		<meta charset="UTF-8" />
 		<meta name="viewport" content="width=device-width" />
 		<meta name="description" content="Wildways is a slower, warmer way through Minecraft." />
-		<title>Wildways — Find your own way</title>
+		<title>Wildways — A Minecraft Fabric mod</title>
 	</head>
 	<body>
+		<header class="site-header">
+			<nav class="header-inner" aria-label="Primary navigation">
+				<div class="platform-links" aria-label="Mod platforms">
+					<a href="#curseforge">CurseForge</a>
+					<a href="#modrinth">Modrinth</a>
+				</div>
+				<a class="wordmark" href="/" aria-label="Wildways home">Wild<span>Ways</span></a>
+				<a class="wiki-link" href="/wiki/">Open the Wiki <span aria-hidden="true">→</span></a>
+			</nav>
+		</header>
+
 		<main>
 			<section class="hero" aria-labelledby="hero-title">
 				<div class="sky" aria-hidden="true"><span class="moon"></span><span class="star star-one"></span><span class="star star-two"></span><span class="star star-three"></span></div>
 				<div class="ridge ridge-back" aria-hidden="true"></div>
 				<div class="ridge ridge-front" aria-hidden="true"></div>
-				<nav aria-label="Primary navigation"><a class="wordmark" href="/">Wildways<span>.</span></a><a class="nav-link" href="/wiki/">Open the wiki <span aria-hidden="true">→</span></a></nav>
 				<div class="hero-copy">
 					<p class="eyebrow">A Minecraft Fabric mod</p>
-					<h1 id="hero-title">Find your own way <em>home.</em></h1>
-					<p class="lede">Wildways gives Minecraft a gentler rhythm—where a worn path, a warm hearth, and what lies beyond the hill matter as much as the destination.</p>
-					<div class="actions"><a class="button primary" href="/wiki/">Explore the wiki <span aria-hidden="true">→</span></a><a class="button quiet" href="/wiki/getting-started/">Begin your journey</a></div>
-				</div>
-				<p class="scroll-hint">Take the long way</p>
-			</section>
-
-			<section class="promise" aria-labelledby="promise-title">
-				<p class="eyebrow">A different kind of progress</p>
-				<h2 id="promise-title">Less rush. More reason to look around.</h2>
-				<div class="pillars">
-					<article><span class="marker moss" aria-hidden="true"></span><h3>Settle in</h3><p>Make a place worth returning to. The small comforts of survival are part of the adventure.</p></article>
-					<article><span class="marker stone" aria-hidden="true"></span><h3>Follow the road</h3><p>Build the paths, rails, and quiet connections that turn a world into somewhere lived in.</p></article>
-					<article><span class="marker ember" aria-hidden="true"></span><h3>Wander farther</h3><p>Let curiosity set the pace. Every horizon is an invitation, not a checklist.</p></article>
+					<h1 id="hero-title">Wild<span>Ways</span></h1>
+					<p class="lede">A slower, warmer way through Minecraft—made for wandering farther, building roads home, and finding a reason to stay awhile.</p>
+					<div class="actions">
+						<details class="download-menu">
+							<summary class="button primary">Get the Mod <span aria-hidden="true">↓</span></summary>
+							<div class="download-popover">
+								<a href="#curseforge">CurseForge <span aria-hidden="true">↗</span></a>
+								<a href="#modrinth">Modrinth <span aria-hidden="true">↗</span></a>
+							</div>
+						</details>
+						<a class="button quiet" href="/wiki/">Explore the Wiki <span aria-hidden="true">→</span></a>
+					</div>
 				</div>
 			</section>
 
-			<section class="trail" aria-labelledby="trail-title">
-				<div><p class="eyebrow">The field notes</p><h2 id="trail-title">Everything changes, one step at a time.</h2><p>The wiki is built to grow alongside Wildways. Find practical notes on every block, item, mechanic, and release as the trail unfolds.</p></div>
-				<a class="trail-card" href="/wiki/"><span class="card-icon" aria-hidden="true">✦</span><span><strong>Walk the Wildways</strong><small>Start with the wiki guide</small></span><b aria-hidden="true">→</b></a>
+			<section class="screenshots section-shell" aria-label="Wildways in game">
+				<div class="section-heading"><p class="eyebrow">A look along the path</p><h2>See what waits over the next hill.</h2></div>
+				<div class="screenshot-grid">
+					<figure><div class="scene scene-nest" role="img" aria-label="Placeholder for an Endermite Nest in-game screenshot"></div><figcaption>Endermite Nests</figcaption></figure>
+					<figure><div class="scene scene-road" role="img" aria-label="Placeholder for a Wildways road in-game screenshot"></div><figcaption>Ways between places</figcaption></figure>
+					<figure><div class="scene scene-trader" role="img" aria-label="Placeholder for a Wandering Trader in-game screenshot"></div><figcaption>New faces on the road</figcaption></figure>
+				</div>
+			</section>
+
+			<section class="wiki-overview" aria-labelledby="wiki-title">
+				<div class="section-shell">
+					<a class="wiki-kicker" href="/wiki/">Visit the Wildways Wiki <span aria-hidden="true">→</span></a>
+					<h2 id="wiki-title">A field guide for the long way home.</h2>
+					<div class="wiki-columns">
+						<article><p class="column-number">01</p><h3>Items</h3><ul><li>Endermite Nest</li><li>New Eyes of Ender</li><li>Biome Compass</li></ul><a href="/wiki/items/">more… <span aria-hidden="true">→</span></a></article>
+						<article><p class="column-number">02</p><h3>Mob Changes</h3><ul><li>Endermite</li><li>Wandering Traders</li><li>Sniffer</li></ul><a href="/wiki/mechanics/">more… <span aria-hidden="true">→</span></a></article>
+						<article><p class="column-number">03</p><h3>Mechanics</h3><ul><li>XP System</li><li>Trading Changes</li><li>Difficulty</li></ul><a href="/wiki/mechanics/">more… <span aria-hidden="true">→</span></a></article>
+					</div>
+				</div>
+			</section>
+
+			<section class="changelog section-shell" aria-labelledby="changelog-title">
+				<div class="changelog-heading"><p class="eyebrow">Latest trail notes</p><h2 id="changelog-title">Mini changelog</h2></div>
+				<div class="change-list">
+					<article><p class="change-date">Coming soon</p><div><h3>The first Wildways release</h3><p>Updates, balance changes, and bug fixes will appear here as the mod takes shape.</p></div></article>
+					<a class="all-changes" href="/wiki/changelog/">Read all changelogs <span aria-hidden="true">→</span></a>
+				</div>
 			</section>
 		</main>
-		<footer><a class="wordmark" href="/">Wildways<span>.</span></a><p>Built for unhurried adventures.</p><a href="/wiki/">Wiki</a></footer>
+
+		<footer class="site-footer">
+			<div class="footer-inner">
+				<a class="wordmark" href="/" aria-label="Wildways home">Wild<span>Ways</span></a>
+				<div class="footer-columns">
+					<div><h2>Mod</h2><a href="#curseforge">CurseForge</a><a href="#modrinth">Modrinth</a><a href="/wiki/">Wiki</a><a href="https://www.viclev.com">viclev.com</a></div>
+					<div><h2>Socials</h2><a href="https://linktr.ee/viclev">Viclev Linktree</a><a href="https://youtube.com/@viclevstudios">YouTube</a><a href="https://tiktok.com/@viclev.studios">TikTok</a><a href="https://instagram.com/viclev.studios">Instagram</a><a href="https://threads.com/@viclev.studios">Threads</a><a href="https://x.com/viclevstudios">X</a><a href="https://github.com/viclevstudios">GitHub</a></div>
+					<div><h2>Legal</h2><a href="#imprint">Imprint</a><a href="#privacy">Privacy policy</a></div>
+				</div>
+			</div>
+			<p class="footer-note">Built for unhurried adventures.</p>
+		</footer>
 	</body>
 </html>
