@@ -1,5 +1,7 @@
 ---
 import '../styles/landing.css';
+import { Icon } from '@astrojs/starlight/components';
+import SiteFooter from '../components/SiteFooter.astro';
 ---
 
 <!doctype html>
@@ -13,12 +15,24 @@ import '../styles/landing.css';
 	<body>
 		<header class="site-header">
 			<nav class="header-inner" aria-label="Primary navigation">
-				<div class="platform-links" aria-label="Mod platforms">
-					<a href="#curseforge">CurseForge</a>
-					<a href="#modrinth">Modrinth</a>
+				<div class="platform-area">
+					<div class="platform-links" aria-label="Mod platforms">
+						<a href="#curseforge">CurseForge</a>
+						<a href="#modrinth">Modrinth</a>
+					</div>
+					<details class="platform-menu">
+						<summary>Get the Mod <span aria-hidden="true">↓</span></summary>
+						<div class="platform-popover">
+							<a href="#curseforge">CurseForge <span aria-hidden="true">↗</span></a>
+							<a href="#modrinth">Modrinth <span aria-hidden="true">↗</span></a>
+						</div>
+					</details>
 				</div>
 				<a class="wordmark" href="/" aria-label="Wildways home">Wild<span>Ways</span></a>
-				<a class="wiki-link" href="/wiki/">Open the Wiki <span aria-hidden="true">→</span></a>
+				<div class="header-actions">
+					<a class="wiki-link" href="/wiki/">Open the Wiki <span aria-hidden="true">→</span></a>
+					<a class="github-button" href="https://github.com/viclevstudios" aria-label="Viclev Studios on GitHub"><Icon name="github" size="1.05rem" /></a>
+				</div>
 			</nav>
 		</header>
 
@@ -74,16 +88,6 @@ import '../styles/landing.css';
 			</section>
 		</main>
 
-		<footer class="site-footer">
-			<div class="footer-inner">
-				<a class="wordmark" href="/" aria-label="Wildways home">Wild<span>Ways</span></a>
-				<div class="footer-columns">
-					<div><h2>Mod</h2><a href="#curseforge">CurseForge</a><a href="#modrinth">Modrinth</a><a href="/wiki/">Wiki</a><a href="https://www.viclev.com">viclev.com</a></div>
-					<div><h2>Socials</h2><a href="https://linktr.ee/viclev">Viclev Linktree</a><a href="https://youtube.com/@viclevstudios">YouTube</a><a href="https://tiktok.com/@viclev.studios">TikTok</a><a href="https://instagram.com/viclev.studios">Instagram</a><a href="https://threads.com/@viclev.studios">Threads</a><a href="https://x.com/viclevstudios">X</a><a href="https://github.com/viclevstudios">GitHub</a></div>
-					<div><h2>Legal</h2><a href="#imprint">Imprint</a><a href="#privacy">Privacy policy</a></div>
-				</div>
-			</div>
-			<p class="footer-note">Built for unhurried adventures.</p>
-		</footer>
+		<SiteFooter />
 	</body>
 </html>

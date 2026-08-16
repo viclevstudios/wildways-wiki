@@ -23,3 +23,16 @@ The wiki should be as welcoming as the mod: clear, practical, and never more com
 | A release note | `changelog/` |
 
 After adding content, update the relevant index page and sidebar navigation so it does not become a hidden discovery.
+
+## Related topics
+
+Use related topics instead of automatic previous/next page buttons. Add this optional section at the end of any page and list only genuinely useful next reads:
+
+```md
+## Related Topics
+
+- [Biome Compass](/wiki/items/biome-compass/)
+- [Exploration](/wiki/mechanics/exploration/)
+```
+
+The wiki styles this list as a small group of related links automatically. Omit the section completely when a page does not need it.

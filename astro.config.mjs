@@ -8,6 +8,15 @@ export default defineConfig({
 			title: 'Wildways',
 			description: 'A slower, warmer way through Minecraft.',
 			customCss: ['./src/styles/custom.css'],
+			pagination: false,
+			components: {
+				SiteTitle: './src/components/WikiSiteTitle.astro',
+				Search: './src/components/SearchWithoutShortcut.astro',
+				PageFrame: './src/components/WikiPageFrame.astro',
+				TwoColumnContent: './src/components/WikiTwoColumnContent.astro',
+				PageSidebar: './src/components/WikiPageSidebar.astro',
+				Footer: './src/components/EmptyWikiFooter.astro',
+			},
 			social: [
 				{
 					icon: 'github',
@@ -16,7 +25,7 @@ export default defineConfig({
 				},
 			],
 			sidebar: [
-				{ label: 'Begin here', items: [{ label: 'Welcome to Wildways', slug: 'wiki' }, { label: 'Getting started', slug: 'wiki/getting-started' }] },
+				{ label: 'Overview', items: [{ label: 'Welcome to Wildways', slug: 'wiki' }, { label: 'Getting started', slug: 'wiki/getting-started' }, { label: 'Changelog', slug: 'wiki/changelog' }] },
 				{
 					label: 'The world of Wildways',
 					items: [
@@ -25,7 +34,6 @@ export default defineConfig({
 						{ label: 'Mechanics', slug: 'wiki/mechanics' },
 					],
 				},
-				{ label: 'Keeping track', items: [{ label: 'Changelog', slug: 'wiki/changelog' }, { label: 'Writing for the wiki', slug: 'wiki/writing-for-the-wiki' }] },
 			],
 		}),
 	],
