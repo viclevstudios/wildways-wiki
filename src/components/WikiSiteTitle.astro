@@ -1,1 +1,81 @@
+---
+import { Icon } from '@astrojs/starlight/components';
+
+const { hasSidebar } = Astro.locals.starlightRoute;
+---
+
+{hasSidebar && (
+	<button
+		type="button"
+		class="wiki-sidebar-toggle print:hidden"
+		data-wiki-sidebar-toggle
+		aria-controls="starlight__sidebar"
+		aria-expanded="true"
+		aria-label="Toggle wiki navigation"
+		title="Hide wiki navigation"
+		hidden
+	>
+		<Icon name="bars" size="1.25rem" />
+	</button>
+)}
 <a class="wildways-wordmark" href="/" aria-label="Wildways home">Wild<span>Ways</span></a>
+
+{hasSidebar && (
+	<script is:inline>
+		{
+			const button = document.querySelector('[data-wiki-sidebar-toggle]');
+			const root = document.documentElement;
+			const storageKey = 'wildways-sidebar-collapsed';
+
+			const setCollapsed = (collapsed) => {
+				root.toggleAttribute('data-wiki-sidebar-collapsed', collapsed);
+				button.setAttribute('aria-expanded', String(!collapsed));
+				button.title = collapsed ? 'Show wiki navigation' : 'Hide wiki navigation';
+			};
+
+			try {
+				setCollapsed(localStorage.getItem(storageKey) === 'true');
+			} catch {
+				// The toggle still works when browser storage is unavailable.
+			}
+
+			button.addEventListener('click', () => {
+				const collapsed = button.getAttribute('aria-expanded') === 'true';
+				setCollapsed(collapsed);
+				try {
+					localStorage.setItem(storageKey, String(collapsed));
+				} catch {}
+			});
+
+			button.hidden = false;
+		}
+	</script>
+)}
+
+<style>
+	.wiki-sidebar-toggle { display: none; }
+	.wildways-wordmark { align-self: center; }
+
+	@media (min-width: 50rem) {
+		.wiki-sidebar-toggle:not([hidden]) {
+			align-items: center;
+			background: transparent;
+			border: 1px solid var(--sl-color-gray-4);
+			border-radius: .4rem;
+			color: var(--sl-color-white);
+			cursor: pointer;
+			display: inline-flex;
+			flex: 0 0 2.75rem;
+			justify-content: center;
+			height: 2.75rem;
+			margin-inline-end: .75rem;
+			padding: 0;
+		}
+
+		.wiki-sidebar-toggle:hover,
+		.wiki-sidebar-toggle[aria-expanded='true'] {
+			background: var(--sl-color-accent-low);
+			color: var(--sl-color-accent-high);
+		}
+	}
+</style>

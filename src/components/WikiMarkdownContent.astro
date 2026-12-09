@@ -1,0 +1,55 @@
+---
+import Default from '@astrojs/starlight/components/MarkdownContent.astro';
+import WikiInfobox from './WikiInfobox.astro';
+import { getWikiInfobox } from '../data/wiki-infoboxes';
+
+const info = getWikiInfobox(Astro.locals.starlightRoute.entry.id);
+---
+
+{info ? (
+	<div class="wiki-article-with-infobox">
+		<div class="wiki-article-layout">
+			<WikiInfobox info={info} />
+			<div class="wiki-article-body"><Default><slot /></Default></div>
+		</div>
+	</div>
+) : <Default><slot /></Default>}
+
+<style>
+	:global(.main-pane:has(.wiki-article-with-infobox)) {
+		--sl-content-width: 100%;
+	}
+
+	.wiki-article-with-infobox {
+		container-type: inline-size;
+	}
+
+	.wiki-article-layout {
+		align-items: start;
+		display: grid;
+		gap: clamp(1.25rem, 3cqi, 3rem);
+	}
+
+	.wiki-article-body {
+		min-width: 0;
+	}
+
+	.wiki-article-layout > :global(wiki-infobox) { max-inline-size: 30rem; }
+
+	@container (min-width: 43rem) {
+		.wiki-article-layout {
+			grid-template-areas: 'article infobox';
+			grid-template-columns: minmax(0, 1fr) clamp(15.5rem, 23cqi, 20rem);
+		}
+
+		.wiki-article-layout > :global(wiki-infobox) { grid-area: infobox; }
+		.wiki-article-body { grid-area: article; }
+		.wiki-article-body :global(.sl-markdown-content > :is(p, ul, ol, blockquote)) {
+			max-inline-size: 75ch;
+		}
+	}
+
+	@media print {
+		.wiki-article-with-infobox { container-type: normal; }
+	}
+</style>

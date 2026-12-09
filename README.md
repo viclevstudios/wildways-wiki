@@ -6,17 +6,17 @@ The public documentation site for **Wildways**, a Fabric mod that makes Minecraf
 
 - `/` is the custom Wildways landing page.
 - `/wiki/` is the Starlight-powered documentation area.
-- Wiki content lives in `src/content/docs/` as Markdown. Add a page, then link it in `astro.config.mjs` when it should appear in the sidebar.
+- Wiki content lives in `src/content/docs/` as Markdown. Features, Items, Mobs, and Worldgen populate their sidebar groups from their folders.
 
 ## Writing a new page
 
-1. Choose the right folder: `wiki/items/`, `wiki/blocks/`, `wiki/mechanics/`, or `wiki/changelog/`.
+1. Choose the right folder under `src/content/docs/wiki/`: `features/` for gameplay guides, `items/` for items and blocks, `mobs/` for creature changes, `worldgen/` for generation and structure loot, or `changelog/` for release notes.
 2. Copy the closest existing Markdown file and give it a clear, lowercase filename with hyphens.
 3. Update its frontmatter (`title` and `description`) and write the page in English.
-4. Add the page to the relevant section in `astro.config.mjs` if it should be navigable from the sidebar.
+4. Link the page from its category's `index.md`. Category pages appear automatically in the sidebar. Release notes can be linked from the changelog index.
 5. Run the build before publishing.
 
-The four category index pages contain short templates and conventions. Keeping one game feature per page makes future updates, links, and changelog entries easy to manage.
+See [Writing for the wiki](src/content/docs/wiki/writing-for-the-wiki.md) for editing conventions.
 
 ## Local development
 

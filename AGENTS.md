@@ -14,10 +14,10 @@ This repository is the static documentation website for the Wildways Minecraft F
 ## Content conventions
 
 - Write the primary documentation in clear English.
-- Keep one item, block, or mechanic per Markdown page once detailed documentation is needed.
-- Put new pages in the appropriate `wiki/items`, `wiki/blocks`, `wiki/mechanics`, or `wiki/changelog` folder.
+- Use feature guides for related gameplay changes and individual pages for items, blocks, mobs, and structures that need their own reference.
+- Put pages in `wiki/features`, `wiki/items` (including blocks), `wiki/mobs`, `wiki/worldgen`, or `wiki/changelog`.
 - Include concise frontmatter: `title` and `description`.
-- Update the relevant category index and `astro.config.mjs` navigation when adding a page that readers should discover.
+- Link new pages from the relevant category index. Features, Items, Mobs, and Worldgen populate their sidebar groups from their folders.
 - Write factually. Mark unimplemented or provisional features clearly; do not invent gameplay details.
 
 ## Design conventions

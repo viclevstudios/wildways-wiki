@@ -1,7 +1,19 @@
 ---
 import '../styles/landing.css';
+import type { ImageMetadata } from 'astro';
+import { Image } from 'astro:assets';
 import { Icon } from '@astrojs/starlight/components';
 import SiteFooter from '../components/SiteFooter.astro';
+
+// A PNG named after the gallery entry replaces its placeholder.
+const screenshots = import.meta.glob<ImageMetadata>('../assets/landing-gallery/*.png', { eager: true, import: 'default' });
+const gallery = [
+	{ name: '2026-12-09_06.12.42', caption: 'Farming Improvements', placeholder: 'scene-farming' },
+	{ name: '2026-12-09_06.13.56', caption: 'Quarantine Grounds', placeholder: 'scene-quarantine-grounds' },
+	{ name: '2026-12-09_06.18.55', caption: 'New sets of equipment', placeholder: 'scene-equipment' },
+	{ name: '2026-09-20_22.08.43', caption: 'Unique eyes of ender', placeholder: 'scene-eyes-of-ender'  },
+	{ name: '2026-12-09_06.18.35', caption: 'Overhauled Enchanting', placeholder: 'scene-enchanting'  },
+];
 ---
 
 <!doctype html>
@@ -17,8 +29,8 @@ import SiteFooter from '../components/SiteFooter.astro';
 			<nav class="header-inner" aria-label="Primary navigation">
 				<div class="platform-area">
 					<div class="platform-links" aria-label="Mod platforms">
-						<a href="#curseforge">CurseForge</a>
-						<a href="#modrinth">Modrinth</a>
+						<a href="https://www.curseforge.com/minecraft/mc-mods/wildways">CurseForge</a>
+						<a href="https://modrinth.com/mod/wildways">Modrinth</a>
 					</div>
 					<details class="platform-menu">
 						<summary>Get the Mod <span aria-hidden="true">↓</span></summary>
@@ -30,8 +42,8 @@ import SiteFooter from '../components/SiteFooter.astro';
 				</div>
 				<a class="wordmark" href="/" aria-label="Wildways home">Wild<span>Ways</span></a>
 				<div class="header-actions">
-					<a class="wiki-link" href="/wiki/">Open the Wiki <span aria-hidden="true">→</span></a>
-					<a class="github-button" href="https://github.com/viclevstudios" aria-label="Viclev Studios on GitHub"><Icon name="github" size="1.05rem" /></a>
+					<a class="wiki-link" href="/wiki/">Open the Wiki</a>
+					<a class="github-button" href="https://github.com/viclevstudios/WildWays" aria-label="Source code on GitHub"><Icon name="github" size="1.05rem" /></a>
 				</div>
 			</nav>
 		</header>
@@ -42,45 +54,66 @@ import SiteFooter from '../components/SiteFooter.astro';
 				<div class="ridge ridge-back" aria-hidden="true"></div>
 				<div class="ridge ridge-front" aria-hidden="true"></div>
 				<div class="hero-copy">
-					<p class="eyebrow">A Minecraft Fabric mod</p>
 					<h1 id="hero-title">Wild<span>Ways</span></h1>
-					<p class="lede">A slower, warmer way through Minecraft—made for wandering farther, building roads home, and finding a reason to stay awhile.</p>
+					<p class="lede">A Minecraft mod overhauling Minecraft's progression in a vanilla friendly way, without putting too much restrictions on the player. </p>
 					<div class="actions">
 						<details class="download-menu">
-							<summary class="button primary">Get the Mod <span aria-hidden="true">↓</span></summary>
+							<summary class="button primary">Get the Mod</summary>
 							<div class="download-popover">
-								<a href="#curseforge">CurseForge <span aria-hidden="true">↗</span></a>
-								<a href="#modrinth">Modrinth <span aria-hidden="true">↗</span></a>
+								<a href="https://www.curseforge.com/minecraft/mc-mods/wildways">CurseForge <span aria-hidden="true">↗</span></a>
+								<a href="https://modrinth.com/mod/wildways">Modrinth <span aria-hidden="true">↗</span></a>
 							</div>
 						</details>
-						<a class="button quiet" href="/wiki/">Explore the Wiki <span aria-hidden="true">→</span></a>
+						<a class="button quiet" href="/wiki/">Explore the Wiki</a>
 					</div>
 				</div>
 			</section>
 
 			<section class="screenshots section-shell" aria-label="Wildways in game">
-				<div class="section-heading"><p class="eyebrow">A look along the path</p><h2>See what waits over the next hill.</h2></div>
+				<div class="section-heading"><h2>Gallery</h2></div>
 				<div class="screenshot-grid">
-					<figure><div class="scene scene-nest" role="img" aria-label="Placeholder for an Endermite Nest in-game screenshot"></div><figcaption>Endermite Nests</figcaption></figure>
-					<figure><div class="scene scene-road" role="img" aria-label="Placeholder for a Wildways road in-game screenshot"></div><figcaption>Ways between places</figcaption></figure>
-					<figure><div class="scene scene-trader" role="img" aria-label="Placeholder for a Wandering Trader in-game screenshot"></div><figcaption>New faces on the road</figcaption></figure>
+					{gallery.map(({ name, caption, placeholder }) => {
+						const image = screenshots[`../assets/landing-gallery/${name}.png`];
+						return (
+							<figure>
+								{image ? <Image class="scene" src={image} alt="" /> : <div class:list={['scene', placeholder]} aria-hidden="true"></div>}
+								<figcaption>{caption}</figcaption>
+							</figure>
+						);
+					})}
 				</div>
 			</section>
 
 			<section class="wiki-overview" aria-labelledby="wiki-title">
 				<div class="section-shell">
-					<a class="wiki-kicker" href="/wiki/">Visit the Wildways Wiki <span aria-hidden="true">→</span></a>
-					<h2 id="wiki-title">A field guide for the long way home.</h2>
+					<h2 id="wiki-title">The WildWays Wiki</h2>
 					<div class="wiki-columns">
-						<article><p class="column-number">01</p><h3>Items</h3><ul><li>Endermite Nest</li><li>New Eyes of Ender</li><li>Biome Compass</li></ul><a href="/wiki/items/">more… <span aria-hidden="true">→</span></a></article>
-						<article><p class="column-number">02</p><h3>Mob Changes</h3><ul><li>Endermite</li><li>Wandering Traders</li><li>Sniffer</li></ul><a href="/wiki/mechanics/">more… <span aria-hidden="true">→</span></a></article>
-						<article><p class="column-number">03</p><h3>Mechanics</h3><ul><li>XP System</li><li>Trading Changes</li><li>Difficulty</li></ul><a href="/wiki/mechanics/">more… <span aria-hidden="true">→</span></a></article>
+						<article>
+							<h3>Features</h3>
+							<ul><li>New Equipment</li><li>Enchanting &amp; Repairing</li><li>Better Potions</li><li>Improved Food system</li><li>Exploration Changes</li><li>New Eyes of Ender</li><li>Improvements to the Wither</li><li>Endermite Additions</li></ul>
+							<a href="/wiki/features/">Browse Features <span aria-hidden="true">→</span></a>
+						</article>
+						<article>
+							<h3>Items</h3>
+							<ul><li>Endermite Nest</li><li>Biome Compass</li><li>Runes</li></ul>
+							<a href="/wiki/items/">Browse Items <span aria-hidden="true">→</span></a>
+						</article>
+						<article>
+							<h3>Mobs</h3>
+							<ul><li>Endermite</li><li>Wandering Trader</li><li>Sniffer</li></ul>
+							<a href="/wiki/mobs/">Browse Mobs <span aria-hidden="true">→</span></a>
+						</article>
+						<article>
+							<h3>Worldgen</h3>
+							<ul><li>Quarantine Grounds</li><li>Volcanite Ore</li><li>Bastion Remnants</li></ul>
+							<a href="/wiki/worldgen/">Browse Worldgen <span aria-hidden="true">→</span></a>
+						</article>
 					</div>
 				</div>
 			</section>
 
 			<section class="changelog section-shell" aria-labelledby="changelog-title">
-				<div class="changelog-heading"><p class="eyebrow">Latest trail notes</p><h2 id="changelog-title">Mini changelog</h2></div>
+				<div class="changelog-heading"><h2 id="changelog-title">Changelog</h2></div>
 				<div class="change-list">
 					<article><p class="change-date">Coming soon</p><div><h3>The first Wildways release</h3><p>Updates, balance changes, and bug fixes will appear here as the mod takes shape.</p></div></article>
 					<a class="all-changes" href="/wiki/changelog/">Read all changelogs <span aria-hidden="true">→</span></a>

@@ -1,25 +1,25 @@
 ---
 title: Welcome to Wildways
-description: Find your own way through a slower, warmer Minecraft world.
+description: A Fabric mod that changes Minecraft survival progression and exploration.
 ---
 
-Wildways is a Minecraft Fabric mod for players who would rather follow a lantern-lit road than race to the finish line.
+## The goal
 
-It reshapes the rhythm of survival around exploration, settling down, and the small useful things that make a world feel like home. The goal is familiar Minecraft with room to linger—not a new tech tree to master.
+Wildways is a Fabric mod that changes how players progress through Minecraft survival. It adds equipment upgrade paths, reworks enchanting and experience, and gives exploration a larger role in obtaining items and reaching the End.
 
-> This wiki grows with the mod. Entries marked as planned describe direction, not a promise that a feature is already available.
+The mod is designed for a slower pace of survival, with more opportunities to explore, build, and make use of existing Minecraft features.
 
-## Start your journey
+## Getting the mod
 
-- Read [Getting started](/wiki/getting-started/) for the shape of the mod and how to use this wiki.
-- Browse [items](/wiki/items/), [blocks](/wiki/blocks/), and [mechanics](/wiki/mechanics/) as features arrive.
-- Check the [changelog](/wiki/changelog/) to see what changed on each release.
+Wildways is available as a standalone mod and as a modpack.
+- [Installation](/wiki/installation/) covers the standalone mod.
+- [Modpack](/wiki/features/modpack/) covers setup, configuration, and companion mods.
 
-## A quiet kind of progress
+## The main ideas
 
-Wildways is guided by a few simple ideas:
+Wildways follows four design goals.
 
-1. **Explore with purpose.** A distant biome, a new trail, and a useful stop on the road should all feel worthwhile.
-2. **Build connections.** Paths, rails, bridges, and settlements make the world easier—and nicer—to live in.
-3. **Use what Minecraft already has.** Underused vanilla materials and systems deserve another look.
-4. **Keep it natural.** Progression should invite a player forward, never turn into mandatory grind.
+1. **Progression.** Give equipment several upgrade paths and reduce repetitive tasks.
+2. **Survival and exploration.** Reward travel, improve everyday interactions, and give players in-game alternatives to the debug screen.
+3. **Vanilla features.** Give underused Minecraft mechanics more practical uses.
+4. **Alternatives.** Add ways to accomplish existing goals through different activities.

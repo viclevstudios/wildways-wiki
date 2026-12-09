@@ -1,9 +1,9 @@
 ---
 title: Writing for the wiki
-description: A short field guide for keeping Wildways documentation useful.
+description: Editorial conventions for contributing to the Wildways Wiki.
 ---
 
-The wiki should be as welcoming as the mod: clear, practical, and never more complicated than it needs to be.
+Wiki articles describe Wildways mechanics in clear, direct language. Start by identifying the subject and explaining what it does, then cover how it is obtained, used, or encountered.
 
 ## Keep pages useful
 
@@ -17,22 +17,29 @@ The wiki should be as welcoming as the mod: clear, practical, and never more com
 
 | If it is… | Add it under… |
 | --- | --- |
-| A thing held in an inventory | `items/` |
-| A thing placed in the world | `blocks/` |
-| A rule or behaviour affecting play | `mechanics/` |
+| A guide to a gameplay system or related changes | `features/` |
+| An item, ingredient, tool, or placeable block | `items/` |
+| A mob's behavior, drops, or trades | `mobs/` |
+| A structure, an ore deposit, or a change to generated loot | `worldgen/` |
 | A release note | `changelog/` |
 
-After adding content, update the relevant index page and sidebar navigation so it does not become a hidden discovery.
+Link each new page from its category index. Features, Items, Mobs, and Worldgen are added to the sidebar automatically. Use `sidebar.order` in the frontmatter to set a specific position.
+
+## Recipes and loot
+
+Use an **Obtaining** section where applicable, with headings such as **Crafting**, **Generated loot**, or **Trading**. In crafting tables, give the ingredient quantities, recipe image, and result count. If the correct image is pending, mark the existing image as a placeholder and describe the shaped recipe in text.
+
+Store images in `src/assets/` and give each image alt text that identifies the recipe. For structure loot, list stack size, pool weight, chance per container, average items per container, and the average number of containers to search. State the number of rolls in each pool. Link to the corresponding structure, mob, or item page.
 
 ## Related topics
 
-Use related topics instead of automatic previous/next page buttons. Add this optional section at the end of any page and list only genuinely useful next reads:
+A **Related Topics** section is optional. Place it at the end of the page and link to articles that explain a relevant mechanic, source, or use.
 
 ```md
 ## Related Topics
 
 - [Biome Compass](/wiki/items/biome-compass/)
-- [Exploration](/wiki/mechanics/exploration/)
+- [Transport & Exploration](/wiki/features/transport-and-exploration/)
 ```
 
-The wiki styles this list as a small group of related links automatically. Omit the section completely when a page does not need it.
+The wiki automatically styles this section as a group of related links. Include it only when the links help readers continue looking up the subject.

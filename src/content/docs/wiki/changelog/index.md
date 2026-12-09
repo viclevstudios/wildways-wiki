@@ -1,13 +1,13 @@
 ---
 title: Changelog
-description: A trail of every Wildways release.
+description: Release notes and version-specific installation information for Wildways.
 ---
 
-Each release gets its own page here, newest first. This keeps version-specific installation notes and feature changes easy to find.
+The changelog lists releases in reverse chronological order. Each release has its own page for changes and version-specific installation notes.
 
 ## Release page template
 
-Create files with a sortable version or date prefix, for example `0-1-0.md`.
+Give each file a sortable version or date prefix such as `0-1-0.md`.
 
 ```md
 ---
@@ -33,4 +33,4 @@ description: First public release.
 - Fabric Loader / Fabric API requirements
 ```
 
-Only include headings that contain entries. Be clear about breaking changes and about worlds or server updates that need special care.
+Include headings only when they have entries. State which changes can affect existing worlds or require additional steps when updating a server.
