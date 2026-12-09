@@ -30,4 +30,4 @@ Turtle Arrows deal 50% more base damage. Range Arrows travel 50% faster and deal
 - [Potions](/wiki/features/potions/)
 - [Special Arrows](/wiki/items/special-arrows/)
 - [Jungle Pyramids](/wiki/worldgen/jungle-pyramids/)
-- [Equipment & Enchanting Quests](/wiki/items/equipment-and-enchanting-quests/)
+- [Equipment & Enchanting Quests](/wiki/items/quest-book/#the-key-to-powerful-elements)

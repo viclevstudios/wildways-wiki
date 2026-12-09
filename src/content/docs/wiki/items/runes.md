@@ -18,6 +18,8 @@ Runes are consumable enchanting ingredients that determine the level applied to 
 | 4 × Chiseled Stone Bricks, 2 × Diamond, 2 × Shulker Shell, 1 × Volcanite | ![Crafting recipe for 1 × Volcanite Rune](<../../../../assets/wildways_volcanite_rune.png>) | 1 × Volcanite Rune |
 | 4 × Chiseled Stone Bricks, 2 × Diamond, 2 × Echo Shard, 1 × Volcanite | ![Crafting recipe for 1 × Volcanite Rune](<../../../../assets/wildways_volcanite_rune (1).png>) | 1 × Volcanite Rune |
 
+Obtaining a Copper Ingot, Iron Ingot, Gold Ingot, or Diamond unlocks the corresponding rune. Obtaining Volcanite unlocks both Volcanite Rune recipes.
+
 ### Trading
 
 An apprentice Librarian sells either a Copper Rune for 10 emeralds or an Iron Rune for 20 emeralds. An expert Librarian sells a Golden Rune for 30 emeralds. These are base prices. See [Librarian trades](/wiki/features/trading/#librarians) for the full list.
@@ -40,4 +42,3 @@ The table gives the requirements for enchantments that can reach the listed tier
 
 - [Enchanting Catalyst](/wiki/items/enchanting-catalyst/)
 - [Enchanting & Repairing](/wiki/features/enchanting-and-repairing/)
-- [Recipe Discovery](/wiki/items/recipe-discovery/)

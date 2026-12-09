@@ -17,6 +17,8 @@ Refinement templates are consumable smithing templates used to upgrade weapons, 
 | 4 × Diamond, 1 × Emerald | ![Crafting recipe for Diamond Refinement](../../../../assets/wildways_diamond_refinement.png) | 1 × Diamond Refinement |
 | 4 × Volcanite, 1 × Emerald | ![Crafting recipe for Volcanite Refinement](../../../../assets/wildways_volcanite_refinement.png) | 1 × Volcanite Refinement |
 
+Obtaining Nether Quartz, an Amethyst Shard, a Gold Ingot, a Diamond, or Volcanite unlocks the corresponding refinement template.
+
 ## Smithing
 
 At a Smithing Table, the refinement goes in the template slot and compatible equipment goes in the base slot. The material slot is left empty. Taking the upgraded item consumes the template.
@@ -35,4 +37,3 @@ Refinements support swords, spears, pickaxes, axes, shovels, hoes, helmets, ches
 
 - [Equipment](/wiki/features/equipment/)
 - [Volcanite](/wiki/items/volcanite/)
-- [Recipe Discovery](/wiki/items/recipe-discovery/)

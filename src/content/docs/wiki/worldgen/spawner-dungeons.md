@@ -19,9 +19,15 @@ Each dungeon chest rolls for a Protection book. A zombie, spider, or skeleton sp
 
 Abandoned camp chests and Mineshaft chest minecarts can contain a [map to a nearby registered dungeon](/wiki/items/explorer-maps/).
 
-## Related Topics
+## Maps to a dungeon
 
-- [Structure Loot](/wiki/worldgen/structure-loot/)
+The chance applies when a registered dungeon is found within 1,024 blocks.
+
+| Source | Item | Stack size | Weight | Chance per container | Avg. items per container | Avg. containers to search |
+| --- | --- | ---: | --- | ---: | ---: | ---: |
+| Abandoned camp chest or Mineshaft chest minecart | Map to a registered spawner dungeon within 1,024 blocks | 1 | — | 25.0% | 0.250 | 4.0 |
+
+## Related Topics
 
 - [Explorer Maps](/wiki/items/explorer-maps/)
 - [Enchanting & Repairing](/wiki/features/enchanting-and-repairing/)

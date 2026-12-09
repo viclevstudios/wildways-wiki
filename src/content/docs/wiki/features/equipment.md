@@ -120,7 +120,7 @@ Spears support Lunge and other compatible enchantments. The [book source guide](
 - [Volcanite](/wiki/items/volcanite/)
 - [Enchanting & Repairing](/wiki/features/enchanting-and-repairing/)
 - [Trading](/wiki/features/trading/)
-- [Configuration](/wiki/features/configuration/#equipment)
+- [Configuration](/wiki/configuration/#equipment)
 
 ## Creative inventory
 

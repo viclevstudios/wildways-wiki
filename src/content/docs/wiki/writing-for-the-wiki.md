@@ -31,6 +31,8 @@ Use an **Obtaining** section where applicable, with headings such as **Crafting*
 
 Store images in `src/assets/` and give each image alt text that identifies the recipe. For structure loot, list stack size, pool weight, chance per container, average items per container, and the average number of containers to search. State the number of rolls in each pool. Link to the corresponding structure, mob, or item page.
 
+Loot tables with **Stack size**, **Weight**, **Chance per …**, and **Avg. …** columns are automatically collapsible. For separate pools, use headings such as **Weight: Common (4–8 rolls)** and **Weight: Treasure (2–3 rolls)**.
+
 ## Related topics
 
 A **Related Topics** section is optional. Place it at the end of the page and link to articles that explain a relevant mechanic, source, or use.

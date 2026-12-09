@@ -17,9 +17,9 @@ Wildways can be added to a Fabric modpack. Features can be configured individual
 
 Wildways creates `config/wildways.json` on first launch. It can be edited directly or through **Mods → WildWays → Configure** if Mod Menu is installed. Options include feature toggles for rune enchanting and special arrows, as well as adjustable values such as potion stack size. Restart Minecraft or the dedicated server to apply changes.
 
-For multiplayer, gameplay settings are configured on the server. Settings read independently by both the client and server should match. [Configuration](/wiki/features/configuration/) lists the relevant keys and defaults.
+For multiplayer, gameplay settings are configured on the server. Settings read independently by both the client and server should match. [Configuration](/wiki/configuration/) lists the relevant keys and defaults.
 
-When other mods or datapacks modify recipes, trades, loot, or world generation, test their combined behavior in a fresh world before applying the changes to an existing save. World generation changes only apply to new chunks. [Datapacks & Resource Packs](/wiki/features/configuration/#datapacks--resource-packs) documents world-specific overrides and Quest Book customization.
+When other mods or datapacks modify recipes, trades, loot, or world generation, test their combined behavior in a fresh world before applying the changes to an existing save. World generation changes only apply to new chunks. [Datapacks & Resource Packs](/wiki/configuration/#datapacks--resource-packs) documents world-specific overrides and Quest Book customization.
 
 ## Companion mods
 
@@ -33,7 +33,6 @@ Modern Minecarts adds train coupling, Copper Rails, and new rail controls. Its p
 
 ## Related Topics
 
-- [Getting started](/wiki/getting-started/)
-- [Configuration](/wiki/features/configuration/)
-- [Datapacks & Resource Packs](/wiki/features/configuration/#datapacks--resource-packs)
+- [Configuration](/wiki/configuration/)
+- [Datapacks & Resource Packs](/wiki/configuration/#datapacks--resource-packs)
 - [Changelog](/wiki/changelog/)

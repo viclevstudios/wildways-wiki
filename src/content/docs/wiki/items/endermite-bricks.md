@@ -26,6 +26,10 @@ The stair recipe also accepts a horizontally mirrored pattern.
 | 1 × Endermite Bricks | ![Stonecutting recipe for Endermite Brick Stairs](../../../../assets/wildways_endermite_brick_stairs_from_wildways_endermite_bricks_stonecutting.png) | 1 × Endermite Brick Stairs |
 | 1 × Endermite Bricks | ![Stonecutting recipe for Endermite Brick Wall](../../../../assets/wildways_endermite_brick_wall_from_wildways_endermite_bricks_stonecutting.png) | 1 × Endermite Brick Wall |
 
+### Recipe unlocks
+
+Obtaining an Endermite Shell unlocks the brick recipe. Obtaining Endermite Bricks unlocks the slab, stair, and wall recipes for crafting and stonecutting.
+
 ## Related Topics
 
 - [Endermite Shell](/wiki/items/endermite-shell/)

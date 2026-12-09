@@ -16,7 +16,7 @@ An [Endermite Shell](/wiki/items/endermite-shell/) brews an Awkward Potion into 
 | Unease | 3 minutes | 10% |
 | Strong Unease | 90 seconds | 20% |
 
-A player affected by Unease can spawn an Endermite by breaking a solid block. An affected Creeper has a separate chance to spawn an Endermite for each solid block damaged by its explosion.
+A player affected by Unease can spawn an Endermite by breaking a solid block. An affected Creeper has a separate chance to spawn an Endermite for each solid block damaged by its explosion. Strong Unease increases the chance. Splash potions and tipped arrows can apply Unease to a Creeper from a distance.
 
 ## Supreme potions
 
@@ -64,4 +64,4 @@ The Fletching Table can use any of these potion forms to tip ordinary arrows. By
 - [Arrows](/wiki/features/arrows/)
 - [Endermites](/wiki/features/endermites/)
 - [Endermite Shell](/wiki/items/endermite-shell/)
-- [Brewing and Boss Quests](/wiki/items/brewing-and-boss-quests/)
+- [Brewing and Boss Quests](/wiki/items/quest-book/#the-alchemists-shelf)

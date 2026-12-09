@@ -1,5 +1,6 @@
 ---
 import type { ImageMetadata } from 'astro';
+import { Image } from 'astro:assets';
 import type { Infobox } from '../data/wiki-infoboxes';
 
 interface Props { info: Infobox }
@@ -18,10 +19,11 @@ const icons = import.meta.glob<ImageMetadata>('../assets/infoboxes/*.png', { eag
 				</select>
 			)}
 		</div>
+		{info.picture && <Image class="infobox-picture" src={info.picture.src} alt={info.picture.alt} width={640} />}
 		{info.variants.map(({ name, images, rows }, index) => (
 			<section data-infobox-variant aria-label={name} hidden={index > 0}>
 				{info.variants.length > 1 && <p class="infobox-variant-name" hidden>{name}</p>}
-				<div class:list={['infobox-art', { 'infobox-art--set': images.length > 1 }]}>
+				{images.length > 0 && <div class:list={['infobox-art', { 'infobox-art--set': images.length > 1 }]}>
 					{images.map((image, imageIndex) => {
 						const icon = icons[`../assets/infoboxes/${image}.png`];
 						if (!icon) throw new Error(`Missing Wiki infobox icon: ${image}`);
@@ -29,9 +31,23 @@ const icons = import.meta.glob<ImageMetadata>('../assets/infoboxes/*.png', { eag
 						const alt = images.length === 1 ? name : `${name} — ${pieces[imageIndex]}`;
 						return <img src={icon.src} alt={alt} width={icon.width} height={icon.height} />;
 					})}
-				</div>
+				</div>}
 				<dl>
-					{rows.map(([label, value]) => <div><dt>{label}</dt><dd>{value}</dd></div>)}
+					{rows.map(([label, value]) => (
+						<div>
+							<dt>{label}</dt>
+							<dd>
+								{typeof value === 'string' ? value : 'href' in value ? (
+									<a href={value.href}>{value.label}</a>
+								) : (
+									<details>
+										<summary>{value.summary}</summary>
+										<ul>{value.items.map((item) => <li>{item}</li>)}</ul>
+									</details>
+								)}
+							</dd>
+						</div>
+					))}
 				</dl>
 			</section>
 		))}
@@ -113,6 +129,16 @@ const icons = import.meta.glob<ImageMetadata>('../assets/infoboxes/*.png', { eag
 		font-weight: 650;
 		padding: .55rem 1rem;
 	}
+
+	.infobox-picture {
+		display: block;
+		inline-size: 100%;
+		block-size: auto;
+	}
+
+	dd a, dd summary { color: var(--sl-color-text-accent); }
+	dd summary { cursor: pointer; }
+	dd ul { margin-block-start: .45rem; padding-inline-start: 1.1rem; }
 
 	.infobox-art {
 		align-items: center;

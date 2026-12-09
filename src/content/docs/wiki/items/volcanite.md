@@ -31,8 +31,8 @@ Volcanite is a Nether material used to upgrade equipment. It is refined from Raw
 | --- | --- | --- |
 | 9 × Raw Volcanite | ![Crafting recipe for Block of Raw Volcanite](../../../../assets/wildways_raw_volcanite_block.png) | 1 × Block of Raw Volcanite |
 | 9 × Volcanite | ![Crafting recipe for Block of Volcanite](../../../../assets/wildways_block_of_volcanite.png) | 1 × Block of Volcanite |
-| 1 × Block of Raw Volcanite | ![Crafting recipe for Raw Volcanite](../../../../assets/wildways_raw_volcanite.png)<br><small>Shapeless recipe</small> | 9 × Raw Volcanite |
-| 1 × Block of Volcanite | ![Crafting recipe for Volcanite](../../../../assets/wildways_volcanite_ingot.png)<br><small>Shapeless recipe</small> | 9 × Volcanite |
+| 1 × Block of Raw Volcanite | ![Crafting recipe for Raw Volcanite](../../../../assets/wildways_raw_volcanite.png) | 9 × Raw Volcanite |
+| 1 × Block of Volcanite | ![Crafting recipe for Volcanite](../../../../assets/wildways_volcanite_ingot.png) | 9 × Volcanite |
 
 Either storage block drops itself when mined with an iron-tier pickaxe or better.
 
@@ -41,7 +41,11 @@ Either storage block drops itself when mined with an iron-tier pickaxe or better
 - Make a [Volcanite Refinement](/wiki/items/refinement-templates/) to upgrade Quartz, Amethyst, or Gold equipment.
 - Use refined Volcanite to repair Volcanite gear with Mending at an anvil.
 - Use it as an armor trim material for a coral-red accent.
-- Craft a [Volcanite Rune](/wiki/items/runes/#crafting), an [Eye of Volcanite](/wiki/features/eyes-of-ender/#crafting), or a [Mending book](/wiki/items/enchanted-book-recipes/#shaped-conversions).
+- Craft a [Volcanite Rune](/wiki/items/runes/#crafting), an [Eye of Volcanite](/wiki/features/eyes-of-ender/#crafting), or a [Mending book](/wiki/items/enchanted-books/#shaped-conversions).
+
+### Recipe unlocks
+
+Obtaining Raw Volcanite unlocks smelting and blasting. Obtaining either material unlocks its storage block recipe. Obtaining a storage block unlocks its unpacking recipe.
 
 ## Related Topics
 

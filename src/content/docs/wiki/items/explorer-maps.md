@@ -18,11 +18,12 @@ Explorer maps mark the location of a particular structure. They can be obtained 
 
 Some sources only produce a map if a suitable destination is found within the search range. Holding a filled map reveals its structure marker. A filled map can be copied by crafting it with an empty map.
 
-## Related Topics
+## Pillager Outpost Maps
 
-- [Structure Loot](/wiki/worldgen/structure-loot/#explorer-maps-in-structures)
+The banner-bearing captain of a roaming Pillager patrol can drop a Pillager Outpost Map if the game finds a nearby outpost.
+
+## Related Topics
 
 - [Biome Compass](/wiki/items/biome-compass/)
 - [Transport & Exploration](/wiki/features/transport-and-exploration/)
-- [Pillager](/wiki/mobs/pillager/)
-- [Exploration & End Quests](/wiki/items/exploration-and-end-quests/)
+- [Exploration & End Quests](/wiki/items/quest-book/#beyond-the-trail)

@@ -1,6 +1,14 @@
-type Row = [label: string, value: string];
+import type { ImageMetadata } from 'astro';
+import quarantineGroundsScreenshot from '../assets/landing-gallery/2026-12-09_06.13.56.png';
+
+type RowValue = string | { label: string; href: string } | { summary: string; items: string[] };
+type Row = [label: string, value: RowValue];
 type Variant = { name: string; images: string[]; rows: Row[] };
-export type Infobox = { title: string; variants: Variant[] };
+export type Infobox = {
+	title: string;
+	variants: Variant[];
+	picture?: { src: ImageMetadata; alt: string };
+};
 
 type BlockProperties = {
 	stackSize?: number | null;
@@ -90,7 +98,6 @@ const infoboxes: Record<string, Infobox> = {
 		variants: [block('Horsetail', 'horsetail', { tool: 'None', blastResistance: 0, hardness: 0, transparent: true })],
 	},
 	'wiki/items/enchanted-books': { title: 'Enchanted Book', variants: [enchantedBook] },
-	'wiki/items/enchanted-book-recipes': { title: 'Enchanted Book', variants: [enchantedBook] },
 	'wiki/items/enchanting-catalyst': {
 		title: 'Enchanting Catalyst',
 		variants: [item('Enchanting Catalyst', 'catalyst', true, 64, [['Uses', '4']])],
@@ -177,6 +184,37 @@ const infoboxes: Record<string, Infobox> = {
 			block('Block of Volcanite', 'volcanite_block', volcaniteBlock),
 			block('Block of Raw Volcanite', 'raw_volcanite_block', volcaniteBlock),
 		],
+	},
+	'wiki/worldgen/quarantine-grounds': {
+		title: 'Quarantine Grounds',
+		picture: {
+			src: quarantineGroundsScreenshot,
+			alt: 'Aerial view of Quarantine Grounds paths, stone ruins, and farm plots in a swamp.',
+		},
+		variants: [{
+			name: 'Quarantine Grounds',
+			images: [],
+			rows: [
+				['Dimension', 'Overworld'],
+				['Biomes', {
+					summary: '17 default biomes',
+					items: [
+						'Forest', 'Flower Forest', 'Birch Forest', 'Old Growth Birch Forest', 'Dark Forest',
+						'Taiga', 'Old Growth Pine Taiga', 'Old Growth Spruce Taiga', 'Snowy Taiga',
+						'Jungle', 'Sparse Jungle', 'Bamboo Jungle', 'Swamp',
+						'Plains', 'Sunflower Plains', 'Snowy Plains', 'Savanna',
+					],
+				}],
+				['Mobs', { label: 'Endermite (central anchor)', href: '/wiki/mobs/endermite/' }],
+				['Generates in existing chunks', 'No'],
+				['Default grid spacing', '46 chunks'],
+				['Structure pieces', {
+					summary: 'View pieces',
+					items: ['Central anchor', 'Paths', 'Graves', 'Farms', 'Ruins', 'Hospitals', 'Optional bunker with an Endermite Nest'],
+				}],
+				['Generated loot', { label: 'Chests and secret nest', href: '#generated-loot' }],
+			],
+		}],
 	},
 	'wiki/worldgen/volcanite-ore': {
 		title: 'Volcanite Ore',

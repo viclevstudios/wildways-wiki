@@ -67,7 +67,32 @@ const { hasSidebar } = Astro.locals.starlightRoute;
 			z-index: var(--sl-z-index-menu);
 		}
 
-		:global(starlight-menu-button[aria-expanded='true']) ~ .sidebar-pane { visibility: visible; }
+		@media (max-width: 49.999rem) {
+			.header :global([data-open-modal]) {
+				min-inline-size: 2.75rem;
+				min-block-size: 2.75rem;
+			}
+
+			.sidebar-content :global(:is(a, summary)) {
+				display: flex;
+				align-items: center;
+				min-block-size: 2.75rem;
+			}
+		}
+
+		@media (max-width: 49.999rem) and (prefers-reduced-motion: no-preference) {
+			.sidebar-pane {
+				opacity: 0;
+				transform: translateX(-1rem);
+				transition: opacity 180ms ease, transform 180ms ease, visibility 180ms;
+			}
+		}
+
+		:global(starlight-menu-button[aria-expanded='true']) ~ .sidebar-pane {
+			visibility: visible;
+			opacity: 1;
+			transform: none;
+		}
 
 		.sidebar-content {
 			flex-direction: column;
@@ -87,7 +112,13 @@ const { hasSidebar } = Astro.locals.starlightRoute;
 		}
 
 		@media (min-width: 50rem) {
-			:global([data-has-sidebar]) .header { padding-inline-end: var(--sl-nav-pad-x); }
+			:global([data-has-sidebar]) .header {
+				padding-inline-end: var(--sl-nav-pad-x);
+			}
+
+			:global([data-has-sidebar]) .header > :global(.header) {
+				grid-template-columns: minmax(12rem, var(--sl-sidebar-width)) minmax(0, 1fr) auto;
+			}
 
 			.sidebar-pane {
 				background-color: var(--sl-color-bg-sidebar);
@@ -96,7 +127,21 @@ const { hasSidebar } = Astro.locals.starlightRoute;
 				width: var(--sl-sidebar-width);
 			}
 
-			:global([data-wiki-sidebar-collapsed]) .sidebar-pane { display: none; }
+			:global([data-wiki-sidebar-collapsed]) .sidebar-pane {
+				visibility: hidden;
+				pointer-events: none;
+				transform: translateX(-100%);
+			}
+
+			@media (prefers-reduced-motion: no-preference) {
+				:global([data-wiki-sidebar-animate]) .sidebar-pane {
+					transition: transform 200ms ease, visibility 200ms;
+				}
+
+				:global([data-wiki-sidebar-animate]) .main-frame {
+					transition: padding-inline-start 200ms ease;
+				}
+			}
 		}
 	}
 </style>

@@ -1,36 +1,12 @@
 ---
 title: Changelog
-description: Release notes and version-specific installation information for Wildways.
+description: Updates to Wildways for Minecraft.
 ---
 
-The changelog lists releases in reverse chronological order. Each release has its own page for changes and version-specific installation notes.
+## Wildways 1.0.0
 
-## Release page template
+The first Wildways release for Minecraft 26.3 on Fabric.
 
-Give each file a sortable version or date prefix such as `0-1-0.md`.
-
-```md
----
-title: Wildways 0.1.0
-description: First public release.
----
-
-## Added
-
-- New feature.
-
-## Changed
-
-- A player-facing change.
-
-## Fixed
-
-- A resolved issue.
-
-## Compatibility
-
-- Minecraft version
-- Fabric Loader / Fabric API requirements
-```
-
-Include headings only when they have entries. State which changes can affect existing worlds or require additional steps when updating a server.
+- Added the WildWays Quest Book and new progression paths for equipment, enchanting, and the End Portal.
+- Added Quarantine Grounds, Endermite materials, and Volcanite Ore in the Basalt Deltas.
+- Reworked brewing, fletching, farming, and fishing, and expanded navigation with Biome Compasses and Explorer Maps.

@@ -13,6 +13,7 @@ The mod is designed for a slower pace of survival, with more opportunities to ex
 
 Wildways is available as a standalone mod and as a modpack.
 - [Installation](/wiki/installation/) covers the standalone mod.
+- [Configuration](/wiki/configuration/) lists the gameplay settings and pack overrides.
 - [Modpack](/wiki/features/modpack/) covers setup, configuration, and companion mods.
 
 ## The main ideas

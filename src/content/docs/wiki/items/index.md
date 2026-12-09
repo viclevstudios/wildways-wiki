@@ -24,13 +24,10 @@ This section covers Wildways items and blocks. Their pages list sources, recipes
 - [Runes](/wiki/items/runes/)
 - [Enchanting Catalyst](/wiki/items/enchanting-catalyst/)
 - [Enchanted Books](/wiki/items/enchanted-books/)
-- [Enchanted Book Recipes](/wiki/items/enchanted-book-recipes/)
 - [Special Arrows](/wiki/items/special-arrows/)
 - [Fishing Bait](/wiki/items/fishing-bait/)
 - [Compost](/wiki/items/compost/)
 - [Horsetail](/wiki/items/horsetail/)
-- [Recipe Discovery](/wiki/items/recipe-discovery/)
-- [Structure Loot](/wiki/worldgen/structure-loot/)
 
 ## Endermite materials and blocks
 
@@ -41,7 +38,3 @@ This section covers Wildways items and blocks. Their pages list sources, recipes
 ## Quest Book
 
 - [WildWays Quest Book and rewards](/wiki/items/quest-book/)
-- [Survival Quests](/wiki/items/survival-quests/)
-- [Exploration & End Quests](/wiki/items/exploration-and-end-quests/)
-- [Equipment & Enchanting Quests](/wiki/items/equipment-and-enchanting-quests/)
-- [Brewing & Wither Quests](/wiki/items/brewing-and-boss-quests/)

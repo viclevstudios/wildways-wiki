@@ -28,4 +28,3 @@ This section covers Wildways gameplay systems, including equipment progression, 
 ## Modpacks and servers
 
 - [Modpack](/wiki/features/modpack/) covers Fabric installation and compatibility for companion mods.
-- [Configuration](/wiki/features/configuration/) lists Wildways settings and explains datapacks and resource packs.

@@ -40,6 +40,7 @@ const { hasSidebar } = Astro.locals.starlightRoute;
 			}
 
 			button.addEventListener('click', () => {
+				root.setAttribute('data-wiki-sidebar-animate', '');
 				const collapsed = button.getAttribute('aria-expanded') === 'true';
 				setCollapsed(collapsed);
 				try {

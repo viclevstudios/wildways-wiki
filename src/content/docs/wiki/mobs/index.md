@@ -12,11 +12,13 @@ Wildways changes how some mobs spawn, behave, and interact with players. It also
 
 - [Endermite](/wiki/mobs/endermite/)
 - [Wither](/wiki/mobs/wither/)
-- [Creeper](/wiki/mobs/creeper/)
-- [Creaking](/wiki/mobs/creaking/)
-- [Evoker](/wiki/mobs/evoker/)
-- [Piglin Brute](/wiki/mobs/piglin-brute/)
-- [Pillager](/wiki/mobs/pillager/)
+
+## Mobs covered elsewhere
+
+- [Creaking and Evoker eye sources](/wiki/features/eyes-of-ender/#finding-the-eyes)
+- [Creeper explosions under Unease](/wiki/features/potions/#unease)
+- [Piglin Brute drops](/wiki/worldgen/bastion-remnants/#loot-and-mobs)
+- [Pillager patrol maps](/wiki/items/explorer-maps/#pillager-outpost-maps)
 
 ## Animals and merchants
 

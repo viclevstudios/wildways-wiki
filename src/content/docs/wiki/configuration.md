@@ -1,8 +1,6 @@
 ---
 title: Configuration
 description: Wildways settings, default values, datapack overrides, and Quest Book resource packs.
-sidebar:
-  order: 13
 ---
 
 Wildways stores its settings in `config/wildways.json` in the instance directory. The file can be edited directly or through **Mods → WildWays → Configure** if Mod Menu is installed. **Save** writes the local file. Restart Minecraft or the dedicated server to apply the changes.

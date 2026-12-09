@@ -18,7 +18,7 @@ Wildways adds navigation items and changes boat acceleration, horse breeding, an
 
 With the default settings, boats have an acceleration value of 0.05 in water, compared with 0.04 in vanilla. A foal inherits movement speed, jump strength, and health values at least as high as the corresponding averages of its parents.
 
-Firework boosts cost up to five additional points of Elytra durability by default. Elytra retain their final durability point until the player lands. At one durability point, gliding is still possible, but firework boosts are unavailable. Landing safely at one durability point completes a [Quest Book task](/wiki/items/exploration-and-end-quests/).
+Firework boosts cost up to five additional points of Elytra durability by default. Elytra retain their final durability point until the player lands. At one durability point, gliding is still possible, but firework boosts are unavailable. Landing safely at one durability point completes a [Quest Book task](/wiki/items/quest-book/#beyond-the-trail).
 
 ## Modern Minecarts
 

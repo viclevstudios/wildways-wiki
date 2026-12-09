@@ -40,7 +40,7 @@ Taking the first successful result at each of the listed station types grants 15
 
 The first supported interaction with a Composter, Cauldron, Lodestone, Lectern, or Respawn Anchor also grants this bonus.
 
-The [WildWays Quest Book](/wiki/items/quest-book/#quest-rewards) grants separate rewards for its objectives. The default activity bonuses are configurable under [Experience settings](/wiki/features/configuration/#experience).
+The [WildWays Quest Book](/wiki/items/quest-book/#quest-rewards) grants separate rewards for its objectives. The default activity bonuses are configurable under [Experience settings](/wiki/configuration/#experience).
 
 ## Related Topics
 

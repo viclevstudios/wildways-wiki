@@ -11,9 +11,11 @@ Fishing bait modifies the fishing minigame or the likelihood and quality of cert
 
 | Ingredients | Crafting recipe | Result |
 | --- | --- | --- |
-| 1 × Wheat, 1 × Beetroot | ![Crafting recipe for Beetroot Dough](../../../../assets/wildways_beetroot_dough.png)<br><small>Shapeless recipe</small> | 1 × Beetroot Dough |
-| 1 × Spider Eye, 1 × Sugar | ![Crafting recipe for Candied Bait](../../../../assets/wildways_candied_bait.png)<br><small>Shapeless recipe</small> | 1 × Candied Bait |
-| 1 × Copper Ingot, 1 × Amethyst Shard | ![Crafting recipe for Amethyst Blinker](../../../../assets/wildways_amethyst_blinker.png)<br><small>Shapeless recipe</small> | 1 × Amethyst Blinker |
+| 1 × Wheat, 1 × Beetroot | ![Crafting recipe for Beetroot Dough](../../../../assets/wildways_beetroot_dough.png) | 1 × Beetroot Dough |
+| 1 × Spider Eye, 1 × Sugar | ![Crafting recipe for Candied Bait](../../../../assets/wildways_candied_bait.png) | 1 × Candied Bait |
+| 1 × Copper Ingot, 1 × Amethyst Shard | ![Crafting recipe for Amethyst Blinker](../../../../assets/wildways_amethyst_blinker.png) | 1 × Amethyst Blinker |
+
+Obtaining Beetroot, a Spider Eye, or an Amethyst Shard unlocks Beetroot Dough, Candied Bait, or the Amethyst Blinker, respectively. Obtaining a bait unlocks the recipe for applying it to a Fishing Rod.
 
 ## Usage
 
@@ -37,4 +39,3 @@ One charge is consumed when a fish bites. Reeling in before a bite consumes no c
 
 - [Fishing and Rich Fish](/wiki/features/food/#fishing)
 - [Explorer Maps](/wiki/items/explorer-maps/)
-- [Recipe Discovery](/wiki/items/recipe-discovery/)

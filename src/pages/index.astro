@@ -21,6 +21,7 @@ const gallery = [
 	<head>
 		<meta charset="UTF-8" />
 		<meta name="viewport" content="width=device-width" />
+		<link rel="icon" type="image/png" href="/wildways-launcher-icon.png" />
 		<meta name="description" content="Wildways is a slower, warmer way through Minecraft." />
 		<title>Wildways — A Minecraft Fabric mod</title>
 	</head>
@@ -35,8 +36,8 @@ const gallery = [
 					<details class="platform-menu">
 						<summary>Get the Mod <span aria-hidden="true">↓</span></summary>
 						<div class="platform-popover">
-							<a href="#curseforge">CurseForge <span aria-hidden="true">↗</span></a>
-							<a href="#modrinth">Modrinth <span aria-hidden="true">↗</span></a>
+							<a href="https://www.curseforge.com/minecraft/mc-mods/wildways">CurseForge <span aria-hidden="true">↗</span></a>
+							<a href="https://modrinth.com/mod/wildways">Modrinth <span aria-hidden="true">↗</span></a>
 						</div>
 					</details>
 				</div>
@@ -69,9 +70,9 @@ const gallery = [
 				</div>
 			</section>
 
-			<section class="screenshots section-shell" aria-label="Wildways in game">
-				<div class="section-heading"><h2>Gallery</h2></div>
-				<div class="screenshot-grid">
+			<section class="screenshots section-shell" aria-labelledby="gallery-title">
+				<div class="section-heading"><h2 id="gallery-title">Gallery</h2></div>
+				<div class="screenshot-grid" role="region" aria-label="Wildways screenshots" tabindex="0">
 					{gallery.map(({ name, caption, placeholder }) => {
 						const image = screenshots[`../assets/landing-gallery/${name}.png`];
 						return (
@@ -90,22 +91,56 @@ const gallery = [
 					<div class="wiki-columns">
 						<article>
 							<h3>Features</h3>
-							<ul><li>New Equipment</li><li>Enchanting &amp; Repairing</li><li>Better Potions</li><li>Improved Food system</li><li>Exploration Changes</li><li>New Eyes of Ender</li><li>Improvements to the Wither</li><li>Endermite Additions</li></ul>
+							<ul>
+								<li><a href="/wiki/features/equipment/">New Equipment</a></li>
+								<li><a href="/wiki/features/enchanting-and-repairing/">Enchanting &amp; Repairing</a></li>
+								<li><a href="/wiki/features/potions/">Better Potions</a></li>
+								<li><a href="/wiki/features/food/">Improved Food system</a></li>
+								<li><a href="/wiki/features/transport-and-exploration/">Exploration Changes</a></li>
+								<li><a href="/wiki/features/eyes-of-ender/">New Eyes of Ender</a></li>
+								<li><a href="/wiki/features/wither/">Improvements to the Wither</a></li>
+								<li><a href="/wiki/features/endermites/">Endermite Additions</a></li>
+							</ul>
 							<a href="/wiki/features/">Browse Features <span aria-hidden="true">→</span></a>
 						</article>
 						<article>
 							<h3>Items</h3>
-							<ul><li>Endermite Nest</li><li>Biome Compass</li><li>Runes</li></ul>
+							<ul>
+								<li><a href="/wiki/items/quest-book/">WildWays Quest Book</a></li>
+								<li><a href="/wiki/items/endermite-nest/">Endermite Nest</a></li>
+								<li><a href="/wiki/items/biome-compass/">Biome Compass</a></li>
+								<li><a href="/wiki/items/explorer-maps/">Explorer Maps</a></li>
+								<li><a href="/wiki/items/enchanted-books/">Enchanted Books</a></li>
+								<li><a href="/wiki/items/runes/">Runes</a></li>
+								<li><a href="/wiki/items/refinement-templates/">Refinement Templates</a></li>
+								<li><a href="/wiki/items/fishing-bait/">Fishing Bait</a></li>
+							</ul>
 							<a href="/wiki/items/">Browse Items <span aria-hidden="true">→</span></a>
 						</article>
 						<article>
 							<h3>Mobs</h3>
-							<ul><li>Endermite</li><li>Wandering Trader</li><li>Sniffer</li></ul>
+							<ul>
+								<li><a href="/wiki/mobs/endermite/">Endermite</a></li>
+								<li><a href="/wiki/mobs/wither/">Wither</a></li>
+								<li><a href="/wiki/mobs/horse/">Horse</a></li>
+								<li><a href="/wiki/mobs/sniffer/">Sniffer</a></li>
+								<li><a href="/wiki/mobs/villager/">Villager</a></li>
+								<li><a href="/wiki/mobs/wandering-trader/">Wandering Trader</a></li>
+							</ul>
 							<a href="/wiki/mobs/">Browse Mobs <span aria-hidden="true">→</span></a>
 						</article>
 						<article>
 							<h3>Worldgen</h3>
-							<ul><li>Quarantine Grounds</li><li>Volcanite Ore</li><li>Bastion Remnants</li></ul>
+							<ul>
+								<li><a href="/wiki/worldgen/quarantine-grounds/">Quarantine Grounds</a></li>
+								<li><a href="/wiki/worldgen/volcanite-ore/">Volcanite Ore</a></li>
+								<li><a href="/wiki/worldgen/ancient-cities/">Ancient Cities</a></li>
+								<li><a href="/wiki/worldgen/bastion-remnants/">Bastion Remnants</a></li>
+								<li><a href="/wiki/worldgen/jungle-pyramids/">Jungle Pyramids</a></li>
+								<li><a href="/wiki/worldgen/ocean-monuments/">Ocean Monuments</a></li>
+								<li><a href="/wiki/worldgen/strongholds/">Strongholds</a></li>
+								<li><a href="/wiki/worldgen/trial-chambers/">Trial Chambers</a></li>
+							</ul>
 							<a href="/wiki/worldgen/">Browse Worldgen <span aria-hidden="true">→</span></a>
 						</article>
 					</div>
@@ -115,12 +150,34 @@ const gallery = [
 			<section class="changelog section-shell" aria-labelledby="changelog-title">
 				<div class="changelog-heading"><h2 id="changelog-title">Changelog</h2></div>
 				<div class="change-list">
-					<article><p class="change-date">Coming soon</p><div><h3>The first Wildways release</h3><p>Updates, balance changes, and bug fixes will appear here as the mod takes shape.</p></div></article>
+					<article><p class="change-date">Version 1.0.0</p><div><h3>The first Wildways release</h3><p>New equipment progression, a Quest Book, Quarantine Grounds, and more ways to explore.</p></div></article>
 					<a class="all-changes" href="/wiki/changelog/">Read all changelogs <span aria-hidden="true">→</span></a>
 				</div>
 			</section>
 		</main>
 
 		<SiteFooter />
+		<script>
+			const menus = document.querySelectorAll<HTMLDetailsElement>('.platform-menu, .download-menu');
+
+			document.addEventListener('click', (event) => {
+				for (const menu of menus) {
+					if (menu.open && event.target instanceof Node && !menu.contains(event.target)) {
+						menu.open = false;
+					}
+				}
+			});
+
+			document.addEventListener('keydown', (event) => {
+				if (event.key !== 'Escape') return;
+				for (const menu of menus) {
+					if (!menu.open) continue;
+					menu.open = false;
+					if (event.target instanceof Node && menu.contains(event.target)) {
+						menu.querySelector('summary')?.focus();
+					}
+				}
+			});
+		</script>
 	</body>
 </html>

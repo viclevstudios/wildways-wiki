@@ -104,7 +104,7 @@ Herbivores need light, accessible water, grass or moss for grazing, and sufficie
 
 ### Wildways quests
 
-A compatible Animal Weights installation adds four tasks to **The Secrets of Cooking**. These cover hunting livestock, crafting a Magnifying Glass, inspecting an animal in a suitable habitat, and hunting an adult at weight **8**. **Happy Animals** completes when a player uses the Magnifying Glass on eligible livestock that passes the habitat checks. [Animal Weights quests](/wiki/items/survival-quests/#animal-weights)
+A compatible Animal Weights installation adds four tasks to **The Secrets of Cooking**. These cover hunting livestock, crafting a Magnifying Glass, inspecting an animal in a suitable habitat, and hunting an adult at weight **8**. **Happy Animals** completes when a player uses the Magnifying Glass on eligible livestock that passes the habitat checks. [Animal Weights quests](/wiki/items/quest-book/#animal-weights)
 
 ## Related Topics
 
@@ -112,5 +112,5 @@ A compatible Animal Weights installation adds four tasks to **The Secrets of Coo
 - [Explorer Maps](/wiki/items/explorer-maps/)
 - [Compost](/wiki/items/compost/)
 - [Sniffer](/wiki/mobs/sniffer/)
-- [Survival Quests](/wiki/items/survival-quests/)
+- [Survival Quests](/wiki/items/quest-book/#tails-of-a-parasite)
 - [Modpack](/wiki/features/modpack/#animal-weights)

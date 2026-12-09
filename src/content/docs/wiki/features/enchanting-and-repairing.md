@@ -5,7 +5,7 @@ sidebar:
   order: 7
 ---
 
-Enchanting in Wildways uses a reusable enchanted book to select the enchantment and a rune to determine its level. Books are available from the sources in [Enchanted Books](/wiki/items/enchanted-books/), and some can be obtained through an [Enchanted Book Recipe](/wiki/items/enchanted-book-recipes/).
+Enchanting in Wildways uses a reusable enchanted book to select the enchantment and a rune to determine its level. Books are available from the sources in [Enchanted Books](/wiki/items/enchanted-books/), and some can be obtained through an [Enchanted Book Recipe](/wiki/items/enchanted-books/#crafting-recipes).
 
 ## Enchanting at the table
 
@@ -42,7 +42,6 @@ When workstation storage is enabled, closing an Enchanting Table or anvil leaves
 ## Related Topics
 
 - [Enchanted Books](/wiki/items/enchanted-books/)
-- [Enchanted Book Recipes](/wiki/items/enchanted-book-recipes/)
 - [Runes](/wiki/items/runes/)
 - [Enchanting Catalyst](/wiki/items/enchanting-catalyst/)
 - [Trading](/wiki/features/trading/)

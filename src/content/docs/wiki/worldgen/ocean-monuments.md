@@ -22,5 +22,4 @@ A Depth Strider book can be used with a rune at an [Enchanting Table](/wiki/feat
 ## Related Topics
 
 - [Enchanted Books](/wiki/items/enchanted-books/)
-- [Structure Loot](/wiki/worldgen/structure-loot/)
 - [Potions](/wiki/features/potions/)

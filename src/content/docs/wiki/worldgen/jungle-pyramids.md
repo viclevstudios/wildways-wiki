@@ -19,9 +19,21 @@ Each trap dispenser rolls once for its arrow type and contains 2–7 arrows of t
 
 A [Jungle Pyramid map](/wiki/items/explorer-maps/) can be caught as treasure when fishing in open water in a jungle.
 
-## Related Topics
+## Generated loot
 
-- [Structure Loot](/wiki/worldgen/structure-loot/)
+Both chests roll separately for the Eye of the Tiger.
+
+| Source | Item | Stack size | Weight | Chance per chest | Avg. items per chest | Avg. chests to search |
+| --- | --- | ---: | --- | ---: | ---: | ---: |
+| Jungle Pyramid chest | Eye of the Tiger | 1 | 1/2 | 50.0% | 0.500 | 2.0 |
+
+Books are drawn from the game’s random-loot enchantments.
+
+| Chest | Rolls | Book | Stack size | Weight | Chance per chest | Avg. books per chest | Avg. chests to search |
+| --- | ---: | --- | ---: | --- | ---: | ---: | ---: |
+| Jungle Pyramid | 2–6 | Book from the general pool | 1 | 1/89 | 4.4% | 0.045 | 22.7 |
+
+## Related Topics
 
 - [Eyes of Ender](/wiki/features/eyes-of-ender/)
 - [Special Arrows](/wiki/items/special-arrows/)
