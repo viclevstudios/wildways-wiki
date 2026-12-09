@@ -20,10 +20,10 @@ Volcanite is a Nether material used to upgrade equipment. It is refined from Raw
 
 ### Smelting and blasting
 
-| Input | Workstation | Recipe | Result | Time | XP |
-| --- | --- | --- | --- | ---: | ---: |
-| 1 × Raw Volcanite | Furnace | ![Furnace recipe for smelting Raw Volcanite into Volcanite](../../../../assets/wildways_volcanite_ingot_from_smelting.png) | 1 × Volcanite | 10 seconds | 4 |
-| 1 × Raw Volcanite | Blast Furnace | — | 1 × Volcanite | 5 seconds | 2 |
+| Input | Workstation | Recipe | Result | XP |
+| --- | --- | --- | --- | ---: |
+| 1 × Raw Volcanite | Furnace | ![Furnace recipe for smelting Raw Volcanite into Volcanite](../../../../assets/wildways_volcanite_ingot_from_smelting.png) | 1 × Volcanite | 4 |
+| 1 × Raw Volcanite | Blast Furnace | — | 1 × Volcanite | 2 |
 
 ### Storage blocks
 

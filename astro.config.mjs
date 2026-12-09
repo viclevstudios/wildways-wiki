@@ -33,7 +33,7 @@ export default defineConfig({
 			title: 'Wildways',
 			favicon: '/wildways-launcher-icon.png',
 			description: 'A slower, more relaxed way through Minecraft.',
-			customCss: ['./src/styles/custom.css', './src/styles/wiki-loot.css'],
+			customCss: ['./src/styles/custom.css', './src/styles/wiki-tables.css', './src/styles/wiki-loot.css'],
 			pagination: false,
 			tableOfContents: false,
 			components: {
